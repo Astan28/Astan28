@@ -29,3 +29,8 @@ Two Spring Boot services that keep product search in sync with the product datab
 **PetCam** [→](https://github.com/Astan28/petcam)<br>
 A smart pet camera that streams live to a web app, listens for sudden or unusual noises, and sends an alert to Discord. Each event links to the recorded moment, so you can see what happened.<br>
 <sub>TypeScript · Fastify · React · Python</sub>
+
+
+**Stacja Marzeń** [→](https://github.com/Astan28/Stacja-marzen)<br>
+A website for a nursery. Parents can check prices, browse event photos and send an enrolment form, while the staff can update the content themselves through an admin panel, without touching the code.<br>
+<sub>TypeScript · Next.js · React · Payload CMS · PostgreSQL</sub>
