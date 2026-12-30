@@ -1,6 +1,6 @@
 <img src="assets/name.svg" alt="Wojciech Pilar" width="570">
 
-**Backend Software Engineer**
+**BACKEND SOFTWARE ENGINEER**
 
 The best software is the kind you barely notice. It does its job, feels simple to use, and lets people get on with their day. That's what I like to build.
 
@@ -19,13 +19,13 @@ The best software is the kind you barely notice. It does its job, feels simple t
 <img src="assets/projects.svg" alt="Projects" width="192">
 
 **StreamRAG** [→](https://github.com/Astan28/streamrag)<br>
-Ask questions about a video while it's still playing.<br>
+Ask questions about a video while it's still playing. The app transcribes and indexes the stream as it runs, then answers with links that jump to the exact moment in the player. It uses hybrid search in PostgreSQL and says so when it can't find an answer.<br>
 <sub>Java · Spring Boot · PostgreSQL · Whisper · Ollama</sub>
 
 **Product Search Microservices** [→](https://github.com/Astan28/Kafka-Elasticsearch)<br>
-Two services that keep product search in sync through Kafka.<br>
+Two Spring Boot services that keep product search in sync with the product database. Every change travels through Kafka to Elasticsearch, and if either of them goes down, the updates wait and search catches up afterwards.<br>
 <sub>Java · Spring Boot · Kafka · Elasticsearch · MySQL</sub>
 
-**PetCam** [→](https://github.com/Astan28/petcam) · in development<br>
-An old Android phone turned into a smart pet camera.<br>
+**PetCam** [→](https://github.com/Astan28/petcam)<br>
+A smart pet camera that streams live to a web app, listens for sudden or unusual noises, and sends an alert to Discord. Each event links to the recorded moment, so you can see what happened.<br>
 <sub>TypeScript · Fastify · React · Python</sub>
